@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <title>muazu</title>
+    <head>
+        <style>
+body {
+    margin: 0;
+    height: 100vh;
+    display:flex;
+align-items:center;
+justify-content: center;  
+background-color: rgb(119, 43, 43);
+overflow: hidden;
+}
+.loader, .loader span {
+    width: 100em;
+    height: 10em;
+    border: 0.25em; solid white;
+    position: absolute;
+    mix-blend-mode: screen;
+}
+.loader {
+    background-color: rgb(110, 209, 53);
+    animation: rotating 2s linear infinite;
+}
+@keyframes rotating {
+    to {
+        transform: rotate(1turn);
+    } 
+}
+.loader span {
+    animation: de-roatating 2s linear
+    infinite;
+}
+@keyframes de-roatating {
+    from, to {
+        transform: rotate(-180deg)
+        scale(1.2);
+    }
+}
+.loader span:nth-child(1) {
+    top: 5em;
+    left: 5em;
+    background-color: rgb(14, 14, 117);
+}
+.loader span :nth-child(2)
+top: -5em
+:left: -5em
+background-color: hotpink;
+}
+.loader span :nth-child(3)
+top: 5em
+:left: -5em
+background-color: 
+mediumpurple;
+}
+.loader span :nth-child(4)
+top: -5em
+:left: -5em
+background-color: limegreen;
+}
+
+        </style>
+
+
+    </head>
+    <body>
+    <Div class="loader">
+        <span> amuazu
+            </span>
+        <span> muhammad </span>
+        <span> hassan</span>
+        <span></span>
+    </Div>
+    </body>
+</html>
